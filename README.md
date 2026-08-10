@@ -29,3 +29,11 @@ The objective of this project is to analyze sales data for trends and insights f
 During the preparation of this project, new variables were created and data was cleaned:
 * **`TOTAL_SALES`**: Captures total revenue for each order. Calculated as `PRICE_PER_UNIT * UNITS_SOLD`.
 * **Grouped Variables**: Variables such as product_sales, state_sales, state_men_sales, retailer_purchase_2021, retailer_purchase_2020, top_method, and sales_by_method_2021 were built to isolate metrics by year, state, retailer, and sales method.
+
+
+## Running the file:
+* **Please upload these thre data sets to the python script in order for the script to run successfuly:
+* [TABLE_SALES_885 (1).csv](https://github.com/user-attachments/files/30884755/TABLE_SALES_885.1.csv)
+* [TABLE_RETAILER_885 (1).csv](https://github.com/user-attachments/files/30884756/TABLE_RETAILER_885.1.csv)
+* [TABLE_PRODUCTS_885 (2).csv](https://github.com/user-attachments/files/30884757/TABLE_PRODUCTS_885.2.csv)
+
